@@ -1,8 +1,8 @@
 # Data
 
-The dataset is not published here because it was supplied as RMIT course material.
+`dataset_2019_2022.csv` holds 77,750 rows of SuperFoodMax transactions from January 2019 to May 2022. It was supplied for RMIT's Business Analytics with SQL and Python short course.
 
-To run the notebook, save the file in this folder as `dataset_2019_2022.csv`. It needs these columns:
+Customers appear only as ID numbers. The file has no names or contact details.
 
 | Column | Description |
 |---|---|

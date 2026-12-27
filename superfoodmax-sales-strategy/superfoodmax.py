@@ -23,8 +23,8 @@ def load_transactions(path):
     path = Path(path)
     if not path.exists():
         raise FileNotFoundError(
-            f"{path} not found. The dataset is not published with this project. "
-            "See data/README.md for the file the notebook expects."
+            f"{path} not found. Open the notebook from inside its project folder, "
+            "so that the data folder sits beside it."
         )
     return pd.read_csv(path)
 

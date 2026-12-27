@@ -52,14 +52,17 @@ These are ideas to test. The data shows where revenue comes from, but not how cu
 | [`superfoodmax_analysis.ipynb`](superfoodmax_analysis.ipynb) | The full analysis, with results |
 | [`superfoodmax.py`](superfoodmax.py) | Reusable cleaning, summary and chart functions |
 | [`images/`](images) | Charts saved by the notebook |
-| [`data/README.md`](data/README.md) | The columns the notebook expects |
+| [`data/`](data) | The input dataset and a description of its columns |
 
 ## Run it
 
-The dataset is not included, so add your own copy first (see [`data/README.md`](data/README.md)).
+Everything you need is included, with the dataset in the `data` folder.
 
 ```bash
-cd superfoodmax-sales-strategy
+git clone https://github.com/pavitraschakravarty/Analytics.git
+cd Analytics/superfoodmax-sales-strategy
 pip install -r requirements.txt
 jupyter notebook superfoodmax_analysis.ipynb
 ```
+
+When the notebook opens, choose **Run > Run All Cells**.
